@@ -304,6 +304,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/stuti760/DSA-Practice/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/stuti760/DSA-Practice/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/stuti760/DSA-Practice/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/stuti760/DSA-Practice/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/stuti760/DSA-Practice/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/stuti760/DSA-Practice/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 ## Divide and Conquer
@@ -348,6 +349,7 @@
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/stuti760/DSA-Practice/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2462-total-cost-to-hire-k-workers](https://github.com/stuti760/DSA-Practice/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/stuti760/DSA-Practice/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/stuti760/DSA-Practice/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/stuti760/DSA-Practice/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/stuti760/DSA-Practice/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/stuti760/DSA-Practice/tree/main/3983-subsequence-after-one-replacement/) | Medium |
@@ -409,6 +411,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/stuti760/DSA-Practice/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/stuti760/DSA-Practice/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/stuti760/DSA-Practice/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/stuti760/DSA-Practice/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/stuti760/DSA-Practice/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/stuti760/DSA-Practice/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3499-maximize-active-section-with-trade-i](https://github.com/stuti760/DSA-Practice/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
@@ -1034,16 +1037,28 @@
 | ------- | ------- |
 | [0686-repeated-string-match](https://github.com/stuti760/DSA-Practice/tree/main/0686-repeated-string-match/) | Medium |
 | [1668-maximum-repeating-substring](https://github.com/stuti760/DSA-Practice/tree/main/1668-maximum-repeating-substring/) | Easy |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/stuti760/DSA-Practice/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0686-repeated-string-match](https://github.com/stuti760/DSA-Practice/tree/main/0686-repeated-string-match/) | Medium |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/stuti760/DSA-Practice/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
 ## Knuth–Morris–Pratt Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0686-repeated-string-match](https://github.com/stuti760/DSA-Practice/tree/main/0686-repeated-string-match/) | Medium |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/stuti760/DSA-Practice/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
 ## Boyer–Moore String-Search Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0686-repeated-string-match](https://github.com/stuti760/DSA-Practice/tree/main/0686-repeated-string-match/) | Medium |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/stuti760/DSA-Practice/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
+## Rolling Hash
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/stuti760/DSA-Practice/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/stuti760/DSA-Practice/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
 <!---LeetCode Topics End-->
