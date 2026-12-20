@@ -93,6 +93,7 @@
 | [1882-process-tasks-using-servers](https://github.com/stuti760/DSA-Practice/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/stuti760/DSA-Practice/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2029-stone-game-ix](https://github.com/stuti760/DSA-Practice/tree/main/2029-stone-game-ix/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/stuti760/DSA-Practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/stuti760/DSA-Practice/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/stuti760/DSA-Practice/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/stuti760/DSA-Practice/tree/main/2352-equal-row-and-column-pairs/) | Medium |
@@ -595,6 +596,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/stuti760/DSA-Practice/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/stuti760/DSA-Practice/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/stuti760/DSA-Practice/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/stuti760/DSA-Practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/stuti760/DSA-Practice/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/stuti760/DSA-Practice/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/stuti760/DSA-Practice/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
@@ -916,6 +918,7 @@
 | [0496-next-greater-element-i](https://github.com/stuti760/DSA-Practice/tree/main/0496-next-greater-element-i/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/stuti760/DSA-Practice/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/stuti760/DSA-Practice/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/stuti760/DSA-Practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/stuti760/DSA-Practice/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Design
 | Problem Name | Difficulty |
