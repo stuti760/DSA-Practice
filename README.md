@@ -412,6 +412,7 @@
 | [1768-merge-strings-alternately](https://github.com/stuti760/DSA-Practice/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/stuti760/DSA-Practice/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [1927-sum-game](https://github.com/stuti760/DSA-Practice/tree/main/1927-sum-game/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/stuti760/DSA-Practice/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/stuti760/DSA-Practice/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/stuti760/DSA-Practice/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/stuti760/DSA-Practice/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -460,6 +461,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/stuti760/DSA-Practice/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1668-maximum-repeating-substring](https://github.com/stuti760/DSA-Practice/tree/main/1668-maximum-repeating-substring/) | Easy |
 | [1872-stone-game-viii](https://github.com/stuti760/DSA-Practice/tree/main/1872-stone-game-viii/) | Hard |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/stuti760/DSA-Practice/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/stuti760/DSA-Practice/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/stuti760/DSA-Practice/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/stuti760/DSA-Practice/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
