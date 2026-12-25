@@ -240,6 +240,7 @@
 | [0504-base-7](https://github.com/stuti760/DSA-Practice/tree/main/0504-base-7/) | Easy |
 | [0507-perfect-number](https://github.com/stuti760/DSA-Practice/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/stuti760/DSA-Practice/tree/main/0509-fibonacci-number/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/stuti760/DSA-Practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/stuti760/DSA-Practice/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 | [0779-k-th-symbol-in-grammar](https://github.com/stuti760/DSA-Practice/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/stuti760/DSA-Practice/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
@@ -672,6 +673,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/stuti760/DSA-Practice/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/stuti760/DSA-Practice/tree/main/0226-invert-binary-tree/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/stuti760/DSA-Practice/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/stuti760/DSA-Practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0841-keys-and-rooms](https://github.com/stuti760/DSA-Practice/tree/main/0841-keys-and-rooms/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/stuti760/DSA-Practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/stuti760/DSA-Practice/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
@@ -720,6 +722,7 @@
 | [0461-hamming-distance](https://github.com/stuti760/DSA-Practice/tree/main/0461-hamming-distance/) | Easy |
 | [0476-number-complement](https://github.com/stuti760/DSA-Practice/tree/main/0476-number-complement/) | Easy |
 | [0477-total-hamming-distance](https://github.com/stuti760/DSA-Practice/tree/main/0477-total-hamming-distance/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/stuti760/DSA-Practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/stuti760/DSA-Practice/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 | [0779-k-th-symbol-in-grammar](https://github.com/stuti760/DSA-Practice/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/stuti760/DSA-Practice/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
@@ -766,6 +769,7 @@
 | [0437-path-sum-iii](https://github.com/stuti760/DSA-Practice/tree/main/0437-path-sum-iii/) | Medium |
 | [0538-convert-bst-to-greater-tree](https://github.com/stuti760/DSA-Practice/tree/main/0538-convert-bst-to-greater-tree/) | Medium |
 | [0669-trim-a-binary-search-tree](https://github.com/stuti760/DSA-Practice/tree/main/0669-trim-a-binary-search-tree/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/stuti760/DSA-Practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0841-keys-and-rooms](https://github.com/stuti760/DSA-Practice/tree/main/0841-keys-and-rooms/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/stuti760/DSA-Practice/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/stuti760/DSA-Practice/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
