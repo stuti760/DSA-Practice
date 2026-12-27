@@ -276,6 +276,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/stuti760/DSA-Practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/stuti760/DSA-Practice/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/stuti760/DSA-Practice/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
+| [3894-traffic-signal-color](https://github.com/stuti760/DSA-Practice/tree/main/3894-traffic-signal-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -433,6 +434,7 @@
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/stuti760/DSA-Practice/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/stuti760/DSA-Practice/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/stuti760/DSA-Practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/stuti760/DSA-Practice/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/stuti760/DSA-Practice/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -755,6 +757,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/stuti760/DSA-Practice/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/stuti760/DSA-Practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/stuti760/DSA-Practice/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/stuti760/DSA-Practice/tree/main/3894-traffic-signal-color/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
