@@ -131,6 +131,7 @@
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/stuti760/DSA-Practice/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/stuti760/DSA-Practice/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/stuti760/DSA-Practice/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/stuti760/DSA-Practice/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -592,6 +593,7 @@
 | [3312-sorted-gcd-pair-queries](https://github.com/stuti760/DSA-Practice/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3364-minimum-positive-sum-subarray](https://github.com/stuti760/DSA-Practice/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/stuti760/DSA-Practice/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/stuti760/DSA-Practice/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
